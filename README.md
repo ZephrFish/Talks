@@ -4,9 +4,11 @@
 
 ### 2026
 - Le Tour De Hack 2026. - Building Chaos at Scale - (Was not recorded)
-- BSides Leeds 2026. - Archaic Creativity - TBC
-- Steelcon 2026. - Overengineering it Like You'd Steal It -  TBC
-- Hack Glasgow 2026. - The Hunted becomes the Hunter - TBC
+- [BSides Leeds 2026. - Archaic Creativity](https://www.youtube.com/watch?v=TI1zsdvUREc)
+- Steelcon 2026. - Overengineering it Like You'd Steal It -  (Was not recorded)
+- Hack Glasgow 2026. - The Hunted becomes the Hunter - (Was not recorded)
+- CRESTCon 2026. - Blending into the Noise - (Was not recorded)
+- Hack Thursday Oct 2026 - Title TBC - (Will not be recorded but come along and listen!)
 
 ### 2025 
 - Securi-Tay 2025. - Think Like An Adversary - [Recording](https://www.youtube.com/watch?v=i1mlVhGGWlU)
