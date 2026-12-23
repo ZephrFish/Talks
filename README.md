@@ -8,7 +8,7 @@
 - Steelcon 2026. - Overengineering it Like You'd Steal It -  (Was not recorded)
 - Hack Glasgow 2026. - The Hunted becomes the Hunter - (Was not recorded)
 - CRESTCon 2026. - Blending into the Noise - (Was not recorded)
-- Hack Thursday Oct 2026 - Title TBC - (Will not be recorded but come along and listen!)
+- Hack Thursday Oct 2026 - Baselining to Blend In - (Will not be recorded but come along and listen!)
 
 ### 2025 
 - Securi-Tay 2025. - Think Like An Adversary - [Recording](https://www.youtube.com/watch?v=i1mlVhGGWlU)
