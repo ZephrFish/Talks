@@ -39,7 +39,7 @@
 - [Securi-Tay 2020. - So You want to learn Red Teaming](https://youtu.be/LbvMF4sN_mo)
 - [DC44141 April 2020. - So You Want To Learn Red Teaming](https://www.youtube.com/watch?v=bNedi7F-97M&feature=emb_logo)
 - [TUDublin HackerSoc. Red Team Talk](https://www.youtube.com/watch?time_continue=482&v=BmkDMPef7f0&feature=emb_logo)
-- [CRESTCon 2020. Nijūshiho - A Year Targeting Nippon](https://www.youtube.com/watch?v=nGBXUYbMqFk&feature=emb_logo)
+- CRESTCon 2020. Nijūshiho - A Year Targeting Nippon
 
 ### 2019
 
